@@ -15,6 +15,6 @@ window.EVENT={
   "end": "2027-01-23T16:00:00+05:00"
  },
  "contacts": [
-  {"name": "Amir Hussain", "role": "Organizer", "photo": "assets/organizer.jpg", "phones": ["0329-7708928"]}
+  {"name": "Amir Hussain", "role": "Organizer", "photo": "assets/amir.jpg", "phones": ["0329-7708928"]}
  ]
 };
